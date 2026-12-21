@@ -20,11 +20,11 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@vitejs/plugin-basic-ssl": "^2.3.0",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "globals": "^17.15.0",
-    "jsdom": "^31.2.0",
+    "jsdom": "^31.3.0",
     "madness-engine": "github:h1ddenpr0cess20/madness-engine#358f979ba082700b414d5e9e62262d7cc0a45959",
-    "vite": "^8.4.2"
+    "vite": "^8.4.4"
   },
   "overrides": {
     "minimatch": "^11.0.3",
