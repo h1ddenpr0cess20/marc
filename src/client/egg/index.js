@@ -1,7 +1,7 @@
 import { createEgg, createEggBlot } from 'madness-engine/heroes/debater-egg/index';
 import { createTileKitchen } from 'madness-engine/props/tile-kitchen';
 import { environmentFrom, studioEnvironment } from 'madness-engine/props/metalglobe';
-import { paintRoom } from 'madness-engine/textures/rooms/house';
+import { paintRoom } from 'madness-classics/textures/rooms/house';
 
 import { DEFAULT_LOOK, eggOptions, normalizeLook } from './looks.js';
 
