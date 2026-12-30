@@ -23,7 +23,8 @@
     "eslint": "^10.16.0",
     "globals": "^17.15.0",
     "jsdom": "^31.2.0",
-    "madness-engine": "github:h1ddenpr0cess20/madness-engine#358f979ba082700b414d5e9e62262d7cc0a45959",
+    "madness-classics": "github:h1ddenpr0cess20/madness-classics#3b3d5f4447ffc7477e9caecde00f1b9b7d73dc7b",
+    "madness-engine": "github:h1ddenpr0cess20/madness-engine#bdd69b6f9a80d33b5f7dbbd8f5e6c7e48c2b0c8b",
     "vite": "^8.4.2"
   },
   "overrides": {
